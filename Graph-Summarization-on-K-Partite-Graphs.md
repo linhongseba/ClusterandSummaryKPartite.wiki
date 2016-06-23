@@ -191,9 +191,7 @@ Output:
 >
    numit       number of iterations numit (default 500)
 >
-   abort       abort iteration if (normalized) change of cost function is 
-
-                   below this treshold (default 1e-10)
+   abort       abort iteration if (normalized) change of cost function is below this treshold (default 1e-10)
 >
    verbose     text output (default true)
 >
@@ -203,8 +201,10 @@ Output:
    Summary   a summary k-paritite super graph
 >
    Cluster   clustering cell vector of the $k$-type vertices
->
-   fs  cost function value 
+> 
+ fs  cost function value 
+
+
 %
 % Output is such that Aij-Ci*Bij*Cj' has minimal Frobenius norm.
 %
