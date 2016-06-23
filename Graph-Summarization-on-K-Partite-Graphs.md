@@ -142,46 +142,69 @@ Demo_code/
 
 # Usage
    ## Simple Graph Summarization
+
    % function [B,C,fs]=GraphSum(A,[param,value])
 %
+
 % Input: 
-%   k-partite graph A, given as cell array with matrix A{i,j}=A{j,i}
-%       describing weights between vertices of color i and those of color j
-%
-% Additional optional input [param,value]:
-%   clusters    number of vertex clusters of given color (default [2 ...2])
-%   numit       number of iterations numit (default 1000)
-%   abort       abort iteration if (normalized) change of cost function is 
-%                   below this threshold (default 1e-10)
-%   verbose     text output (default true)
-%   verbosecompact  compact text output during counting (default true)
-%
-% Output:
-%   B   k-partite summary graph
-%   C   the mapping between original vertices and super nodes in summary graph
-%   fs  cost function value in each iteration
-%
-% Output is such that Aij-Ci*Bij*Cj' has minimal Frobenius norm.
+
+  k-partite graph A, given as cell array with matrix A{i,j}=A{j,i}
+      describing weights between vertices of color i and those of color j
+
+Additional optional input [param,value]:
+
+> 
+clusters:      number of vertex clusters of given color (default [2 ...2])
+>
+numit:       number of iterations numit (default 1000)
+>
+abort:       abort iteration if (normalized) change of cost function is below this threshold (default 1e-10)
+>
+verbose:     text output (default true)
+>
+verbosecompact:  compact text output during counting (default true)
+> 
+  
+
+
+
+Output:
+>
+   B   k-partite summary graph
+>
+   C   the mapping between original vertices and super nodes in summary graph
+>
+   fs  cost function value in each iteration
+
+ Output is such that Aij-Ci*Bij*Cj' has minimal Frobenius norm.
 
 ## Advanced Graph Summarization
 
-%
-% Input: 
-%   k-partite graph A, given as cell array with matrix A{i,j}=A{j,i}
-%       describing weights between vertices of type i and those of type j
-%
-% Additional optional input [param,value]:
-%   clusters   maximum number of super vertices (default n)
-%   numit       number of iterations numit (default 500)
-%   abort       abort iteration if (normalized) change of cost function is 
-%                   below this treshold (default 1e-10)
-%   verbose     text output (default true)
-%   verbosecompact  compact text output during counting (default true)
-%
-% Output:
-%   Summary   a summary k-paritite super graph
-%   Cluster   clustering cell vector of the $k$-type vertices
-%   fs  cost function value 
+
+ Input: 
+   k-partite graph A, given as cell array with matrix A{i,j}=A{j,i}
+       describing weights between vertices of type i and those of type j
+
+ Additional optional input [param,value]:
+>
+   clusters   maximum number of super vertices (default n)
+>
+   numit       number of iterations numit (default 500)
+>
+   abort       abort iteration if (normalized) change of cost function is 
+
+                   below this treshold (default 1e-10)
+>
+   verbose     text output (default true)
+>
+   verbosecompact  compact text output during counting (default true)
+
+ Output:
+   Summary   a summary k-paritite super graph
+>
+   Cluster   clustering cell vector of the $k$-type vertices
+>
+   fs  cost function value 
 %
 % Output is such that Aij-Ci*Bij*Cj' has minimal Frobenius norm.
 %
