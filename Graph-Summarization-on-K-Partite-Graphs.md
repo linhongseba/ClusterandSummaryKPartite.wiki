@@ -5,7 +5,9 @@
 - [Q and A](#common-questions)
 
 # Related Publications
-
+Unsupervised Entity Resolution on Multi-type Graphs.
+Linhong Zhu, Majid Ghasemi-Gol, Pedro Szekely, Aram Galstyan and Craig Knoblock.
+To be appeared in International Sematic Web Conference (ISWC), 2016. 
 # Code Location
 matlab/
   code/
